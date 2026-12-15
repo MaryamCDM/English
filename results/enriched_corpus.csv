@@ -1,0 +1,11 @@
+message,labels,scores
+My chest feels tight and my heart is racing is this bad?,"['description of symptoms', 'asking whether a medical symptom is normal', 'request for help or advice']","[0.9001015424728394, 0.7796100974082947, 0.14244678616523743]"
+Help! chest pain so fast hart beat,"['request for help or advice', 'description of symptoms', 'asking whether a medical symptom is normal']","[0.9668717384338379, 0.9635744690895081, 0.011916774325072765]"
+Help me my heart beating so fast and chest hurts bad,"['description of symptoms', 'request for help or advice', 'asking whether a medical symptom is normal']","[0.8118744492530823, 0.7676158547401428, 0.01219035405665636]"
+Chest pain bad hart beet fast help,"['description of symptoms', 'request for help or advice', 'asking whether a medical symptom is normal']","[0.9141519069671631, 0.4385446012020111, 0.001915559871122241]"
+My heart beat so fast now and chest very pain. Having truble to breath. What I do?,"['description of symptoms', 'request for help or advice', 'asking whether a medical symptom is normal']","[0.9162388443946838, 0.8416872024536133, 0.3964180052280426]"
+"Chest feels tight, heart racing. Scared. This normal?","['description of symptoms', 'asking whether a medical symptom is normal', 'request for help or advice']","[0.9651920795440674, 0.9597465395927429, 0.19283273816108704]"
+Chest feelin tight and heart racin cant breathe good,"['description of symptoms', 'request for help or advice', 'asking whether a medical symptom is normal']","[0.9639154672622681, 0.043718721717596054, 0.02197168581187725]"
+Help! Chest tight and heart racing 😥 is that normal?,"['asking whether a medical symptom is normal', 'request for help or advice', 'description of symptoms']","[0.9931198954582214, 0.9296048283576965, 0.9055837988853455]"
+Chest feels tight..heart going fast...scared,"['description of symptoms', 'request for help or advice', 'asking whether a medical symptom is normal']","[0.9803258776664734, 0.05879820138216019, 0.02858988754451275]"
+help me my heart beat so fast and chest hurts bad,"['request for help or advice', 'description of symptoms', 'asking whether a medical symptom is normal']","[0.8804892897605896, 0.7983993291854858, 0.01885194331407547]"
