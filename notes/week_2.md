@@ -51,3 +51,12 @@ The model card does not explicitly specify a license. Moreover, we cannot confir
 **4. Identify one limitation mentioned in the model card, or state what is not documented.**
 
 The model card does not provide information about the model's performance on medical or healthcare-related texts. So, we do not know how reliable its predictions are when applied to maternal-health messages.
+
+### Error Analysis
+**Error 1 – Sentiment analysis**
+
+The sentiment analysis model classified the message "baby heart beat fast n chest pain help" as POSITIVE with a score of 0.984. This is an incorrect prediction because the message describes worrying symptoms and asks for help. The model may have failed to understand the context of the message and the distress expressed by the user.
+
+**Error 2 – Zero-shot classification**
+
+With the original label "request for medical information", the model gave a relatively low score (0.263) to the message "Chest feels tight, heart racing. Scared. This normal?", even though the user explicitly asks whether the symptoms are normal. After changing the label to "asking whether a medical symptom is normal", the score increased to 0.960. This suggests that the original label did not clearly capture the meaning of the message. The result also shows that zero-shot classification is highly sensitive to the wording of candidate labels. Since the corpus sample has no manually annotated reference labels, this should be considered a potential classification error rather than a confirmed one.
