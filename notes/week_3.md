@@ -2,6 +2,10 @@
 
 In the first experiment, all three blocks produced the same classification: "request for help or advice". To check whether this was caused by the wording of the message, I tested a second sentence. The results were still identical for temperature 0 and temperature 1.0, but the fixed-seed block consistently returned "description of symptoms". This shows that changing the generation settings can affect the output, while fixing the seed makes the generation reproducible. I will use temperature 0 for my project because stable and consistent classifications are important for this task.
 
+### Step 2 - Additional test
+
+I tested the classifier on three messages, including a short message ("Help!") and an unrelated one ("The weather is beautiful today."). The model correctly classified the first two messages but incorrectly classified the unrelated message as a description of symptoms instead of returning "unknown". I also tested the retry mechanism by temporarily forcing an invalid category, which triggered the validation errors and eventually returned "unknown".
+
 ### Step 3 – Model Comparison
 
 The agreement rate between DistilBART and Qwen2.5 was 40% (4 out of 10 documents).
