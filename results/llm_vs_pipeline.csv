@@ -1,0 +1,11 @@
+doc_id,pipeline_prediction,llm_prediction,agree
+1,description of symptoms,request for medical information,False
+2,request for help or advice,request for help or advice,True
+3,description of symptoms,request for help or advice,False
+4,description of symptoms,request for help or advice,False
+5,description of symptoms,request for help or advice,False
+6,description of symptoms,request for medical information,False
+7,description of symptoms,request for medical information,False
+8,asking whether a medical symptom is normal,request for help or advice,False
+9,description of symptoms,request for medical information,False
+10,request for help or advice,request for help or advice,True
